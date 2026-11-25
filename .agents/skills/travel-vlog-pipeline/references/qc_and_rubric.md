@@ -23,6 +23,7 @@
 3. **繁體中文字型防豆腐字**：Windows 環境一律以 `--font-file` 明確指定 `C:\Windows\Fonts\msjhbd.ttc` 或 `C:\Windows\Fonts\NotoSansTC-VF.ttf`，並用 `look.py` 實際查看影格確認無缺字。
 4. **Suno / 抒情曲風勿盲用自動 Beat Snap**：當 `scenes.py --beats` 回傳 `confidence < 0.5` 時，改以樂句長度（2～4 拍倍數）與 RMS 能量高峰區間編排高光段落，避免生硬切點。
 5. **自動排除相機代理檔**：掃描多日資料夾時忽略 `00/` 或 `.lrv` 低解析度代理檔，僅處理正式 `.mp4`/`.mov`。
+6. **硬字幕與軟字幕切勿同時設為預設**：若採用 `--mode burn` 燒入硬字幕，**不可**在同一支 MP4 再 `--mode mux --default-track` 內封相同文字的軟字幕軌，且外部 `.srt` 應避免與影片完全同名，否則播放器（PotPlayer/VLC）會自動疊加雙層重疊字幕。
 
 ---
 

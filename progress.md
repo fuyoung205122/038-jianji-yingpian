@@ -4,34 +4,31 @@
 > 最後更新：2026-11-25
 
 ## 目前狀態
-已完成兩大旅遊長片專案的電影級高畫質正式版製作與交付：
-1. **《九州之旅》6 日全紀錄 V3 正式版（92 / 100 分）** — 441 支素材（138.55 GB），`1080p25, CRF 18, -14.2 LUFS`。
-2. **《日本北陸冬之旅》5 日全紀錄 V2 正式版（94 / 100 分）** — 791 支素材（163.63 GB），`1080p30, CRF 18, -14.02 LUFS`，含 **63 條底部繁中電影級硬字幕燒錄**、23 個右上地標角標、4 支 50→30fps `0.6×` 原生物理慢動作與 P0～P2 全套升級。
-
-同時已將最新實戰流程升級封裝於專案層級 Skill `travel-vlog-pipeline`（v1.1，`.agents/skills/travel-vlog-pipeline/`）。
+已完成《九州之旅》（V3 92/100）、《日本北陸冬之旅》（V2 正式版）與 **《2020 生活紀事・四季家庭精選》（`D:\素材\2020`，491 支素材，93 / 100 分）** 的完整製作與交付，並持續強化專案層級 Skill `travel-vlog-pipeline`（新增 `--resume` 斷點續傳與單鏡頭章節相容支援）。
 
 ## 已完成項目
 - [x] 初始化 Git 版本控制（Initial Commit `b87beba`）與標準目錄架構
 - [x] 安裝全域 `ffmpeg-skill`（v4.7.1）並驗證本機 Python 3.12.10、FFmpeg 8.1.1、Pillow 12.2.0 環境
-- [x] 更新 `architecture.md` 定案自動化剪輯管線架構，並將 `work/` 加入 `.gitignore`
-- [x] **九州 1012 單日樣版 & 6 日全紀錄 V1/V2 → V3 正式版（92 / 100 分）**：交付 `E:\adobe\poto\九州之旅_6日全紀錄_正式版_v3.mp4`、`_preview.png`、`.srt`
-- [x] **建立並升級專案層級 Skill `travel-vlog-pipeline`（v1.0 → v1.1）**：
-  - 建立 `SKILL.md`、`references/qc_and_rubric.md`、`examples/storyboard.example.json` 與 `scan_sheets.py`、`audit_shake.py`、`build_vlog_master.py`
-  - v1.1 升級：`build_vlog_master.py` 新增 **底部硬字幕燒錄（`caption.py --mode burn`，PlayResY=288 單行電影字號 `16pt / margin 16 / outline 1.5`）** 與自訂 **`slowmo_factor`**（支援 50→30fps `0.6×` 物理慢動作）；修復 `audit_shake.py` 錯誤列印鍵值
-- [x] **日本北陸 5 日全紀錄 V1 快速審片樣版（89 / 100 分）**：
-  - 掃描 `E:\adobe\poto\日本北陸`（`0205`～`0209`，排除 `LRV`）791 支素材產出 10 張聯絡圖並逐張審閱
-  - 執行 126 支候選鏡頭＋20 支核心 Hero 窗口之光流穩定度量化體檢，篩選 70 支平穩鏡頭
-  - 視覺審片即時修正 ASS 硬字幕字號與邊距，交付 `E:\adobe\poto\日本北陸冬之旅_5日全紀錄_樣版_v1.mp4`（18 PASS / 0 FAIL）
-- [x] **日本北陸 5 日全紀錄 V2 正式版（P0～P2 全套升級，94 / 100 分）**：
-  - P0：分段審片替換松本城、一蘭拉麵、宇治平等院 3 支局部遮擋鏡頭並單幀確認純淨無穿幫
-  - P1：總長精準對齊 **`240.23 s`**，完整貼合背景音樂《旅遊合掌村.mp3》（`240.00 s`）尾音
-  - P2：Day 5（50fps）新增 4 支 `0.6×` 物理慢動作、4 支 `vidstab` 穩像、Day 2/3 雪天一級調色、正式版 `CRF 18` `medium` 壓製（`434.8 MB`）
-  - 63 條底部硬字幕（零斷行、零缺字）＋23 個右上地標角標＋`-14.02 LUFS / -2.39 dBTP`＋YouTube QC 18 PASS / 0 FAIL
-  - 交付：`E:\adobe\poto\日本北陸冬之旅_5日全紀錄_正式版_v2.mp4`、`_preview.png`、`.srt`
+- [x] 更新 `architecture.md` 定案技術選型與自動化剪輯管線架構，並將 `work/` 加入 `.gitignore`
+- [x] **九州 1012 單日五幕精選樣版**：掃描 128 支（39.79 GB）產出 5 張聯絡圖、精選 47 支並交付 `E:\adobe\poto\九州之旅_1012_樣版.mp4`（通過 YouTube QC）
+- [x] **九州 6 日全紀錄 V1 → V2 穩定進化版**：掃描 1011～1016 共 441 支（138.55 GB，排除 `.lrv` 代理檔），透過 `scenes.py --shots` 量化光流抖動並篩測 63 支備選，全面替換 18 支高抖動鏡頭及 3 支穿幫鏡頭，搭配 2 支 `stabilize.py` 防手震
+- [x] **九州 6 日全紀錄 V3 正式版（P0～P4 全套升級，92 / 100 分）**：
+  - P0：`crop.py` 精準裁切風鈴隧道（`1984×1116`）徹底消除左下角手機穿幫
+  - P1：新增 3.6 秒高光開場鉤子（Cold Open）接 3 秒「九州之旅」漸層標題卡
+  - P2：6 支 50→25 fps 原生 0.5× 物理慢動作、Day 4／Day 6 陰天一級色彩對齊、正式版 `CRF 18` `medium` 壓製
+  - P3：10 個右上角極簡繁中地標角標＋同步產出 `.srt` 字幕檔
+  - P4：`-14.2 LUFS / -1.6~-1.7 dBTP` 兩段式標準化與 YouTube QC 驗證通過
+- [x] **九州 V3 字幕雙版本交付與重疊修復**：
+  - 無損內封軟字幕版：`E:\adobe\poto\九州之旅_6日全紀錄_正式版_v3_含字幕.mp4`（`mov_text`, `zho`, 18/18 PASS / 0 WARN）
+  - 單層大字硬字幕＋右上地標正式版：`E:\adobe\poto\九州之旅_6日全紀錄_正式版_v3_硬字幕.mp4`（23 句繁中旅程淡入淡出硬字幕 `size 22`、移除重複軟字幕軌徹底修復雙層重疊，經單幀審片確認零換行、零重疊）
+- [x] **建立與升級專案層級 Skill**：於 `.agents/skills/travel-vlog-pipeline/` 建立完整管線與避坑知識庫，並於 `build_vlog_master.py` 新增 `--resume` 斷點續傳與單鏡頭章節自動 `fit.py` 相容處理
+- [x] **2020 生活紀事・四季家庭精選正式版（93 / 100 分）**：
+  - 新增遞迴多層資料夾掃描器 `src/scan_2020_sheets.py`，掃描 `D:\素材\2020` 共 20 個日期子資料夾、491 支素材（61.8 GB）產出 11 張聯絡圖
+  - 挑選並下載 CC BY 4.0 無版權配樂 Kevin MacLeod *Porch Swing Days - slower*（3:36.3 / 48 kHz / 320 kbps），對齊成片長度 3:34.4
+  - 量化光流審核 91 支候選並淘汰所有 `flow >= 0.85`，精選 58 支（含 9 支原生慢動作、240→30fps 0.25× 逆光海灘躍起超慢動作、14 支 `vidstab` 穩像、28 個右上角標與 52 句單行淡入淡出繁中硬字幕）
+  - 無損校正 True Peak 至 `-14.04 LUFS / -1.77 dBTP`（YouTube QC 17/17 核心 PASS / 0 FAIL），交付 `E:\adobe\poto\2020生活紀事_四季精選_正式版.mp4`
 
 ## 待處理項目
-- [ ] 使用者檢視《日本北陸冬之旅》V2 正式版與《九州之旅》V3 正式版後準備上傳 YouTube
-- [ ] 將 `.agents/skills/travel-vlog-pipeline/`、`src/`（九州＋北陸分鏡）、`architecture.md` 與交接文件提交 Git Commit
-- [ ] （選用）清理 `work/` 大型暫存中繼檔以釋放磁碟空間
-- [ ] （選用）套用 `travel-vlog-pipeline`（v1.1）製作下一趟旅遊影片
-- [ ] （選用）執行 `winget upgrade Gyan.FFmpeg` 升級 FFmpeg 至 8.1.2+（修復 MagicYUV `CVE-2026-8461`）
+- [ ] 使用者最終檢視《2020 生活紀事》與《九州之旅》正式版，確認無微調需求後進行 YouTube 上傳
+- [ ] （選用）套用 `travel-vlog-pipeline` 製作下一支影片（如 `D:\素材\2021`）
+- [ ] （選用）確認不再重跑中繼檔後清理 `work/`，並視需要執行 `winget upgrade Gyan.FFmpeg` 升級至 8.1.2+

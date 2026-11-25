@@ -4,8 +4,7 @@
 > 最後更新：2026-11-25
 
 ## 下次開工優先任務
-1. **檢視《日本北陸冬之旅》V2 正式版並確認上傳**：實際播放 [日本北陸冬之旅_5日全紀錄_正式版_v2.mp4](file:///E:/adobe/poto/日本北陸冬之旅_5日全紀錄_正式版_v2.mp4)（可搭配 [日本北陸冬之旅_5日全紀錄_正式版_v2.srt](file:///E:/adobe/poto/日本北陸冬之旅_5日全紀錄_正式版_v2.srt) 上傳 YouTube）；若有微調需求（字幕文字或個別鏡頭秒數），直接修改 [storyboard_hokuriku_v2.json](file:///e:/2026andigravity2/038-剪輯影片/src/storyboard_hokuriku_v2.json) 重跑即可。
-2. **提交 Git 版本紀錄**：檢視 `git status`，將本次累積的 `.agents/skills/travel-vlog-pipeline/`（v1.1）、`src/`（九州 V1–V3 與北陸 V1–V2 分鏡腳本）、`architecture.md` 與所有交接文件提交為正式 Commit（大型 `work/` 中繼檔已由 `.gitignore` 排除）。
-3. **（選用）清理 `work/` 大型中繼檔釋放硬碟空間**：若確認《九州之旅》V3 與《日本北陸冬之旅》V2 皆無須局部重跑，可清空 `work/` 目錄（保留 `src/` 與 `.agents/skills/` 即可隨時重建）。
-4. **（選用）套用 `travel-vlog-pipeline`（v1.1）製作下一支旅遊影片**：處理新旅遊素材資料夾時，直接載入 `.agents/skills/travel-vlog-pipeline/SKILL.md`，支援快速樣版→CRF 18 正式版、底部硬字幕燒錄、右上角標與混合幀率物理慢動作。
-5. **（選用）環境與安全性維護**：視需要執行 `winget upgrade Gyan.FFmpeg` 升級至 8.1.2+（修復 `CVE-2026-8461`）；若未來需語音／歌詞自動辨識再安裝 `faster-whisper`。
+1. **確認最新成片並準備發布**：檢視 [2020生活紀事_四季精選_正式版.mp4](file:///E:/adobe/poto/2020生活紀事_四季精選_正式版.mp4)（3:34.4，93/100 分，單層 52 句繁中硬字幕＋右上月份地標）與 [九州之旅_6日全紀錄_正式版_v3_硬字幕.mp4](file:///E:/adobe/poto/九州之旅_6日全紀錄_正式版_v3_硬字幕.mp4)。若《2020 生活紀事》想微調台詞或更換已下載之備選配樂（`Windswept.mp3` / `Life_of_Riley.mp3`），修改 [storyboard_life2020_v1.json](file:///e:/2026andigravity2/038-剪輯影片/src/storyboard_life2020_v1.json) 搭配 `--resume` 即可快速重產。
+2. **套用 `travel-vlog-pipeline` 製作下一支影片**：如需剪輯 `D:\素材\2021` 或其他旅遊／生活素材，直接載入專案 Skill `.agents/skills/travel-vlog-pipeline`（多層年月結構可搭配 `src/scan_2020_sheets.py`）執行 6 階段標準管線。
+3. **（選用）清理大型暫存中繼檔**：若確認《九州之旅》、《日本北陸》與《2020 生活紀事》皆不再重跑中繼檔，可清理 `work/`（保留 `src/` 分鏡與腳本即可隨時重建）以釋放磁碟空間。
+4. **（選用）環境與安全性維護**：視需要執行 `winget upgrade Gyan.FFmpeg` 升級至 8.1.2+（修復 `CVE-2026-8461`）；若未來需語音辨識自動上字幕再安裝 `faster-whisper`。

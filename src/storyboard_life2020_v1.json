@@ -1,0 +1,227 @@
+{
+  "project": "2020 生活紀事・四季家庭精選 正式版 V1（CRF 18＋原生慢動作＋電影硬字幕）",
+  "music_path": "e:\\2026andigravity2\\038-剪輯影片\\work\\life2020\\music\\Porch_Swing_Days_slower.mp3",
+  "music_duration_s": 216.288,
+  "music_credit": "Porch Swing Days - slower by Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "work_output_video": "e:\\2026andigravity2\\038-剪輯影片\\work\\life2020\\build_v1\\2020生活紀事_四季精選_正式版.mp4",
+  "work_output_preview": "e:\\2026andigravity2\\038-剪輯影片\\work\\life2020\\build_v1\\2020生活紀事_四季精選_正式版_preview.png",
+  "work_output_srt": "e:\\2026andigravity2\\038-剪輯影片\\work\\life2020\\build_v1\\2020生活紀事_四季精選_subtitles.srt",
+  "final_output_video": "E:\\adobe\\poto\\2020生活紀事_四季精選_正式版.mp4",
+  "final_output_preview": "E:\\adobe\\poto\\2020生活紀事_四季精選_正式版_preview.png",
+  "final_output_srt": "E:\\adobe\\poto\\2020生活紀事_四季精選_subtitles.srt",
+  "video_spec": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "fit": "crop",
+    "export_crf": 18,
+    "export_fast": false
+  },
+  "font_file": "C:\\Windows\\Fonts\\msjhbd.ttc",
+  "burn_subtitles": {
+    "enabled": true,
+    "language": "zh",
+    "font": "Microsoft JhengHei",
+    "fonts_dir": "C:\\Windows\\Fonts",
+    "font_size": 19,
+    "color": "FFFFFF",
+    "outline_color": "000000",
+    "outline": 1.8,
+    "shadow": 1,
+    "bold": true,
+    "position": "bottom",
+    "margin": 18,
+    "max_lines": 1,
+    "animate": "fade",
+    "box": false
+  },
+  "cold_open_subtitle": "走過四季光影，收藏 2020 最溫柔的生活片刻",
+  "title_card": {
+    "text": "2020 生活紀事",
+    "subtitle": "把平凡的每一天，過成閃閃發光的記憶",
+    "duration": 3.0,
+    "gradient": "0x1e293b:0x7c2d12",
+    "angle": 135,
+    "font_size": 112
+  },
+  "cold_open": [
+    {
+      "day": "0718",
+      "index": 7,
+      "start_override": 6.7,
+      "dur": 1.2,
+      "note": "Hook 1 (flow=0.211): 240fps 盛夏夕陽海灘騰空躍起"
+    },
+    {
+      "day": "0328",
+      "index": 16,
+      "dur": 1.2,
+      "note": "Hook 2 (flow=0.438): 春日粉紅花旗木鄉間花道"
+    },
+    {
+      "day": "0124",
+      "index": 4,
+      "start_override": 1.8,
+      "dur": 1.2,
+      "note": "Hook 3 (flow=0.070): 金色海邊逆光雙人剪影"
+    }
+  ],
+  "day_transition": {
+    "type": "fade",
+    "duration": 0.5
+  },
+  "days": [
+    {
+      "day": "0124",
+      "name": "一月｜金色海灣的冬日序曲",
+      "clips": [
+        {"index": 6, "dur": 3.6, "location": "一月 · 海灣日落", "subtitle": "一月海風微涼，金色夕陽鋪滿整片沙灘", "note": "flow=0.222 海面金色日落"},
+        {"index": 4, "dur": 4.4, "start_override": 1.8, "slowmo": true, "slowmo_factor": 0.5, "subtitle": "逆光裡奔跑的小小身影，開啟這一年故事", "note": "flow=0.070 0.5x慢動作金色海灘剪影"}
+      ]
+    },
+    {
+      "day": "0201",
+      "name": "二月｜苗栗採草莓 × 舊山線 × 台中暖冬",
+      "clips": [
+        {"index": 30, "dur": 3.4, "stabilize": true, "location": "二月 · 苗栗大湖", "subtitle": "暖冬晴日走進草莓園，空氣滿是甜甜果香", "note": "flow=0.703+stab 大湖草莓園全景"},
+        {"index": 28, "dur": 3.2, "subtitle": "親手剪下鮮紅草莓，把冬日甜蜜裝進提籃", "note": "flow=0.640 剪草莓特寫"},
+        {"index": 51, "dur": 3.6, "location": "苗栗 · 銅鑼炮仗花", "subtitle": "橘紅炮仗花如瀑布綻放，點亮整條鄉間步道", "note": "flow=0.549 橘紅炮仗花牆"},
+        {"index": 56, "dur": 3.4, "slowmo": true, "slowmo_factor": 0.5, "subtitle": "暖陽灑落金橘花串，宣告春天的腳步近了", "note": "flow=0.540 0.5x慢動作炮仗花特寫"},
+        {"index": 69, "dur": 3.0, "note": "flow=0.585 冬日粉櫻"},
+        {"index": 102, "dur": 3.2, "stabilize": true, "location": "苗栗 · 舊山線鐵道", "subtitle": "搭上舊山線鐵道自行車，沿百年軌道前行", "note": "flow=0.653+stab 舊山線車站"},
+        {"index": 108, "dur": 3.4, "stabilize": true, "subtitle": "迎著山谷微風並肩笑著，最美是身邊的人", "note": "flow=0.795+stab 父女共乘鐵道車"},
+        {"index": 113, "dur": 3.6, "subtitle": "穿梭七彩光影隧道，彷彿駛進奇幻童話裡", "note": "flow=0.365 七彩光影隧道"},
+        {"index": 124, "dur": 3.4, "stabilize": true, "note": "flow=0.782+stab 鐵道前行縮時POV"},
+        {"index": 132, "dur": 4.8, "start_override": 41.0, "slowmo": true, "slowmo_factor": 0.5, "location": "三義 · 龍騰斷橋", "subtitle": "高空遠眺龍騰斷橋，紅磚遺跡矗立山林", "note": "flow=0.412 0.5x慢動作龍騰斷橋"},
+        {"index": 134, "dur": 3.4, "stabilize": true, "note": "flow=0.671+stab 鐵道車排隊全景"},
+        {"index": 142, "dur": 4.8, "slowmo": true, "slowmo_factor": 0.5, "location": "台中 · 落羽松水岸", "subtitle": "金色落羽松倒映水面，定格冬末溫柔色彩", "note": "flow=0.412 0.5x慢動作落羽松倒影"},
+        {"index": 144, "dur": 3.2, "location": "台中 · 國家歌劇院", "subtitle": "漫步國家歌劇院廣場，享受自在城市午後", "note": "flow=0.155 歌劇院噴泉"},
+        {"index": 148, "dur": 3.2, "note": "flow=0.566 歌劇院陽光廣場縮時"},
+        {"index": 159, "dur": 3.6, "location": "台中 · 審計新村", "subtitle": "在審計新村品嚐一口甜蜜，笑聲是最棒調味", "note": "flow=0.558 審計新村開心品嚐甜點"}
+      ]
+    },
+    {
+      "day": "0229",
+      "name": "二月底｜鄉間田園日常",
+      "clips": [
+        {"index": 6, "dur": 3.8, "location": "二月 · 田園日常", "subtitle": "田埂遇見熱情搖尾小黃狗，收穫純粹療癒", "note": "flow=0.359 田園開心小黃狗"},
+        {"index": 10, "dur": 3.4, "stabilize": true, "subtitle": "陽光下飽滿發亮的小番茄，藏著土地甜美", "note": "flow=0.672+stab 飽滿橙紅小番茄"}
+      ]
+    },
+    {
+      "day": "0328",
+      "name": "三月｜春日微笑與萬紫千紅花海",
+      "clips": [
+        {"index": 1, "dur": 3.6, "stabilize": true, "location": "三月 · 春日微笑", "subtitle": "三月從家裡最燦爛笑臉開始，每刻都珍貴", "note": "flow=0.654+stab 萌娃燦爛笑容"},
+        {"index": 12, "dur": 3.6, "subtitle": "海面被落日染成一片金黃，時間悄悄放慢", "note": "flow=0.198 漁港金色落日縮時"},
+        {"index": 16, "dur": 3.6, "location": "台南 · 春日花旗木", "subtitle": "粉紅花旗木沿鄉間小路盛開，織成夢幻花廊", "note": "flow=0.438 鄉間粉紅花道"},
+        {"index": 14, "dur": 3.2, "stabilize": true, "note": "flow=0.791+stab 藍天粉紅花旗木"},
+        {"index": 25, "dur": 3.6, "location": "台南 · 學甲蜀葵花", "subtitle": "走進比人還高的蜀葵花迷宮，滿眼繽紛生機", "note": "flow=0.412 陽光粉紅蜀葵花"},
+        {"index": 26, "dur": 3.6, "subtitle": "逆光紫色花田隨風搖曳，浪漫得像一幅油畫", "note": "flow=0.583 逆光紫色鼠尾草花田"},
+        {"index": 31, "dur": 4.2, "slowmo": true, "slowmo_factor": 0.5, "subtitle": "大波斯菊在夕陽中閃耀，盛放整個春天溫柔", "note": "flow=0.482 0.5x慢動作夕陽波斯菊"},
+        {"index": 32, "dur": 3.8, "subtitle": "停下腳步望向溫柔暮色，把春日花海記心底", "note": "flow=0.626 女孩花海望向夕陽"}
+      ]
+    },
+    {
+      "day": "040",
+      "name": "四月｜公園午後童趣",
+      "clips": [
+        {"index": 3, "dur": 3.6, "location": "四月 · 公園童趣", "subtitle": "四月陽光剛剛好，溜滑梯歡笑迴盪整個午後", "note": "flow=0.425 公園溜滑梯歡笑"}
+      ]
+    },
+    {
+      "day": "0516",
+      "name": "五月｜奇美博物館湖畔乘涼",
+      "clips": [
+        {"index": 4, "dur": 4.0, "location": "五月 · 奇美博物館", "subtitle": "五月在奇美博物館湖畔乘涼，欣賞純白倒影", "note": "flow=0.606 奇美博物館湖畔"}
+      ]
+    },
+    {
+      "day": "0626",
+      "name": "六月｜水道博物館 × 左鎮化石探險",
+      "color_grade": {"exposure": 0.04, "contrast": 1.05, "saturation": 1.06},
+      "clips": [
+        {"index": 5, "dur": 3.6, "location": "六月 · 山上水道博物館", "subtitle": "初夏走進水道博物館，在巨木沙坑揮灑童心", "note": "flow=0.375 水道博物館巨木沙坑"},
+        {"index": 23, "dur": 3.4, "stabilize": true, "location": "台南 · 左鎮化石園區", "subtitle": "踏入左鎮化石園區光影，展開遠古恐龍探險", "note": "flow=0.746+stab 恐龍聲光展區"}
+      ]
+    },
+    {
+      "day": "0627",
+      "name": "六月底｜古早味灶腳與盛夏稻浪",
+      "color_grade": {"exposure": 0.04, "contrast": 1.05, "saturation": 1.06},
+      "clips": [
+        {"index": 8, "dur": 3.8, "location": "六月 · 鄉村古早味", "subtitle": "體驗古早味大灶料理，飄起溫暖的柴火香氣", "note": "flow=0.110 古早味灶腳體驗"},
+        {"index": 17, "dur": 3.8, "subtitle": "微風拂過無際翠綠稻浪，盛夏正綻放活力", "note": "flow=0.186 盛夏翠綠稻浪"}
+      ]
+    },
+    {
+      "day": "0718",
+      "name": "七月｜盛夏海灘 240fps 逆光躍起",
+      "clips": [
+        {"index": 2, "dur": 3.4, "location": "七月 · 盛夏海岸", "subtitle": "穿過光影斑駁海岸松林，聽見海浪呼喚聲音", "note": "flow=0.251 海岸松林光影步道"},
+        {"index": 4, "dur": 3.6, "subtitle": "湛藍天空與閃耀沙灘相連，這是夏天的自由", "note": "flow=0.157 盛夏海岸藍天縮時"},
+        {"index": 6, "dur": 3.2, "slowmo": true, "slowmo_factor": 0.5, "note": "flow=0.133 240p逆光佇立慢動作"},
+        {"index": 7, "dur": 5.8, "start_override": 6.55, "slowmo": true, "slowmo_factor": 0.25, "location": "盛夏 · 黃金海岸", "subtitle": "朝金色夕陽用力躍起，把快樂定格半空中", "note": "flow=0.211 240p->30p 0.25x無殘影超慢動作跳躍HERO"}
+      ]
+    },
+    {
+      "day": "0825",
+      "name": "八月｜夏日北上・都會地標漫遊",
+      "clips": [
+        {"index": 1, "dur": 3.2, "stabilize": true, "location": "八月 · 桃園馬祖新村", "subtitle": "八月一路北上城市漫遊，走進懷舊馬祖新村", "note": "flow=0.746+stab 馬祖新村紅門長廊"},
+        {"index": 24, "dur": 3.4, "location": "台北 · 艋舺龍山寺", "subtitle": "來到百年古剎龍山寺，在雕樑間感受溫度", "note": "flow=0.352 龍山寺古剎雕樑"},
+        {"index": 28, "dur": 3.6, "subtitle": "午後斜陽穿過廟埕，為喧囂城市添上寧靜", "note": "flow=0.506 龍山寺金色午後斜陽"},
+        {"index": 33, "dur": 3.4, "location": "台北 · 台北 101", "subtitle": "仰望直入雲霄的台北 101，準備登上雲端", "note": "flow=0.531 仰望台北101"},
+        {"index": 43, "dur": 4.8, "slowmo": true, "slowmo_factor": 0.5, "subtitle": "高空俯瞰整座台北盆地，壯闊風景盡收眼底", "note": "flow=0.074 0.5x慢動作101高空城景"},
+        {"index": 47, "dur": 3.4, "subtitle": "親眼見證巨大黃金風阻尼球，感受工藝奇蹟", "note": "flow=0.043 101黃金風阻尼球"},
+        {"index": 57, "dur": 3.4, "subtitle": "騎單車穿梭台北林蔭道，用輕快節奏探索街角", "note": "flow=0.109 台北林蔭道騎單車"},
+        {"index": 58, "dur": 3.2, "stabilize": true, "location": "台北 · 國父紀念館", "subtitle": "來到國父紀念館廣場，仰望蔚藍晴空與飛簷", "note": "flow=0.690+stab 國父紀念館藍天廣場"},
+        {"index": 60, "dur": 3.4, "subtitle": "駐足欣賞整齊劃一衛兵交接，莊嚴又震撼", "note": "flow=0.000 衛兵交接縮時"},
+        {"index": 61, "dur": 3.4, "note": "flow=0.000 衛兵交接儀式"},
+        {"index": 67, "dur": 3.4, "subtitle": "戴上 VR 頭盔盡情奔馳，把笑聲留在夏日午後", "note": "flow=0.149 VR賽車體驗"}
+      ]
+    },
+    {
+      "day": "1003",
+      "name": "十月｜航空教育館秋日探索",
+      "color_grade": {"exposure": 0.04, "contrast": 1.05, "saturation": 1.06},
+      "clips": [
+        {"index": 15, "dur": 3.8, "location": "十月 · 航空教育館", "subtitle": "秋日走進航空教育館，近距離欣賞彩繪戰機", "note": "flow=0.355 鯊魚嘴彩繪戰機"}
+      ]
+    },
+    {
+      "day": "1025",
+      "name": "十月底｜親子手作餅乾與草地揮拍",
+      "clips": [
+        {"index": 11, "dur": 4.2, "location": "十月 · 親子烘焙日", "subtitle": "專注擠出可愛花紋餅乾，把香氣揉進日常裡", "note": "flow=0.113 親子手作擠花餅乾"},
+        {"index": 18, "dur": 3.8, "subtitle": "午後在綠油油草地揮拍奔跑，享受純粹笑聲", "note": "flow=0.091 草地奔跑打羽球"}
+      ]
+    },
+    {
+      "day": "1114",
+      "name": "十一月｜溫馨婚禮祝福",
+      "clips": [
+        {"index": 6, "dur": 4.0, "location": "十一月 · 幸福見證", "subtitle": "十一月見證一場浪漫婚禮，獻上最暖祝福", "note": "flow=0.189 溫馨婚禮祝福剪影"}
+      ]
+    },
+    {
+      "day": "1213",
+      "name": "十二月｜三隻小豬農場歲末歡笑",
+      "clips": [
+        {"index": 1, "dur": 3.4, "stabilize": true, "location": "十二月 · 三隻小豬農場", "subtitle": "歲末來到繽紛農場，五彩錦鯉在池畔悠游", "note": "flow=0.686+stab 彩色錦鯉"},
+        {"index": 18, "dur": 3.2, "stabilize": true, "note": "flow=0.731+stab 滿池錦鯉特寫"},
+        {"index": 15, "dur": 4.2, "stabilize": true, "subtitle": "鏡頭前並肩綻放溫暖微笑，是一年最美風景", "note": "flow=0.663+stab 父女溫馨燦笑合照"},
+        {"index": 25, "dur": 3.8, "subtitle": "漫步在七彩雨傘天幕下，為歲末添上亮麗色彩", "note": "flow=0.486 七彩雨傘天幕步道"},
+        {"index": 14, "dur": 3.8, "subtitle": "搭上林間小火車穿梭暖陽，重拾純真童趣", "note": "flow=0.284 農場小火車 (倒數第2鏡<0.45)"}
+      ]
+    },
+    {
+      "day": "1214",
+      "name": "歲末尾聲｜溫室光影漫步",
+      "color_grade": {"exposure": 0.04, "contrast": 1.05, "saturation": 1.06},
+      "clips": [
+        {"index": 10, "dur": 7.4, "slowmo": true, "slowmo_factor": 0.5, "location": "嘉義 · 溫室天空步道", "subtitle": "謝謝 2020 溫柔相伴，期待下段旅程", "note": "flow=0.085 0.5x慢動作溫室天空步道收尾HERO"}
+      ]
+    }
+  ]
+}

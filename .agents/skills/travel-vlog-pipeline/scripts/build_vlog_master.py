@@ -47,6 +47,32 @@ def process_clip(skill_dir: Path, task: dict) -> dict:
     cut_dur = round(want_dur * slowmo_factor, 3) if is_slowmo else want_dur
     fps = str(task["fps"])
 
+    expected_final = cur
+    if task.get("crop"):
+        expected_final = out_dir / f"{tag}_s1_crop.mp4"
+    if is_slowmo:
+        expected_final = out_dir / f"{tag}_s2_slowmo.mp4"
+    if task.get("stabilize"):
+        expected_final = out_dir / f"{tag}_s3_stab.mp4"
+    if task.get("location"):
+        expected_final = out_dir / f"{tag}_s5_loc.mp4"
+
+    if task.get("resume") and expected_final.exists() and expected_final.stat().st_size > 10000:
+        try:
+            pr = run_skill(skill_dir, "probe.py", [str(expected_final), "--json"], label=f"resume probe {tag}")
+            actual_dur = float(pr.get("duration") or want_dur)
+            return {
+                "tag": tag,
+                "output": str(expected_final),
+                "actual_dur": actual_dur,
+                "slowmo": is_slowmo,
+                "cropped": bool(task.get("crop")),
+                "stabilized": bool(task.get("stabilize")),
+                "location": task.get("location"),
+            }
+        except Exception:
+            pass
+
     last_res = run_skill(
         skill_dir,
         "cut.py",
@@ -237,6 +263,7 @@ def main() -> None:
     ap.add_argument("--work", required=True, help="Working directory for intermediates and verified outputs")
     ap.add_argument("--skill-dir", default=str(DEFAULT_SKILL_DIR), help="Path to ffmpeg-skill/scripts")
     ap.add_argument("--workers", type=int, default=6, help="Parallel clip workers (default 6)")
+    ap.add_argument("--resume", action="store_true", help="Reuse already verified clip outputs in work/clips")
     args = ap.parse_args()
 
     work_dir = Path(args.work)
@@ -420,6 +447,7 @@ def main() -> None:
                     "fps": fps,
                     "fit": fit_mode,
                     "font_file": font_file,
+                    "resume": args.resume,
                 }
             )
     print(f"[3/7] Processing {len(clip_tasks)} curated clips ({args.workers} workers)...", flush=True)
@@ -442,33 +470,60 @@ def main() -> None:
         day_key = day_obj["day"]
         inputs = [clip_out_map[f"d{day_key}_{c['index']:03d}"] for c in day_obj["clips"]]
         day_joined = days_dir / f"day_{day_key}_joined.mp4"
-        res_day = run_skill(
-            skill_dir,
-            "join.py",
-            [
-                *inputs,
-                "--transition",
-                "none",
-                "--width",
-                width,
-                "--height",
-                height,
-                "--fps",
-                fps,
-                "--fit",
-                fit_mode,
-                "--on-silent",
-                "warn",
-                "--quality",
-                "18",
-                "--fast",
-                "--overwrite",
-                "-o",
-                str(day_joined),
-                "--json-brief",
-            ],
-            label=f"join day {day_key}",
-        )
+        if len(inputs) == 1:
+            res_day = run_skill(
+                skill_dir,
+                "fit.py",
+                [
+                    inputs[0],
+                    "--aspect",
+                    "16:9",
+                    "--width",
+                    width,
+                    "--height",
+                    height,
+                    "--fit",
+                    fit_mode,
+                    "--fps",
+                    fps,
+                    "--quality",
+                    "18",
+                    "--fast",
+                    "--overwrite",
+                    "-o",
+                    str(day_joined),
+                    "--json-brief",
+                ],
+                label=f"fit single-clip day {day_key}",
+            )
+        else:
+            res_day = run_skill(
+                skill_dir,
+                "join.py",
+                [
+                    *inputs,
+                    "--transition",
+                    "none",
+                    "--width",
+                    width,
+                    "--height",
+                    height,
+                    "--fps",
+                    fps,
+                    "--fit",
+                    fit_mode,
+                    "--on-silent",
+                    "warn",
+                    "--quality",
+                    "18",
+                    "--fast",
+                    "--overwrite",
+                    "-o",
+                    str(day_joined),
+                    "--json-brief",
+                ],
+                label=f"join day {day_key}",
+            )
         final_day = day_joined
         if day_obj.get("color_grade"):
             cg = day_obj["color_grade"]
