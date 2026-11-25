@@ -4,7 +4,8 @@
 > 最後更新：2026-11-25
 
 ## 下次開工優先任務
-1. **需求分析與規格確認**：向使用者確認「038-剪輯影片」的具體工作目標（例如：單次剪輯任務、批次處理腳本、字幕／轉檔／直式短影音輸出等）與素材路徑。
-2. **技術選型定案與架構更新**：決定是直接以已安裝的 `ffmpeg-skill` 執行影音處理，還是需在 `src/` 開發專案專屬腳本／自動化流程，並將決策寫入 `architecture.md`。
-3. **（選用）FFmpeg 安全性更新**：若需處理不可信來源的 MagicYUV 等影片格式，建議先執行 `winget upgrade Gyan.FFmpeg` 升級至 8.1.2+（修復 `CVE-2026-8461`）。
-4. **（選用）語音轉字幕引擎安裝**：若後續需要 `caption.py --transcribe` 自動辨識字幕，再依需求安裝 `faster-whisper`。
+1. **檢視《日本北陸冬之旅》V2 正式版並確認上傳**：實際播放 [日本北陸冬之旅_5日全紀錄_正式版_v2.mp4](file:///E:/adobe/poto/日本北陸冬之旅_5日全紀錄_正式版_v2.mp4)（可搭配 [日本北陸冬之旅_5日全紀錄_正式版_v2.srt](file:///E:/adobe/poto/日本北陸冬之旅_5日全紀錄_正式版_v2.srt) 上傳 YouTube）；若有微調需求（字幕文字或個別鏡頭秒數），直接修改 [storyboard_hokuriku_v2.json](file:///e:/2026andigravity2/038-剪輯影片/src/storyboard_hokuriku_v2.json) 重跑即可。
+2. **提交 Git 版本紀錄**：檢視 `git status`，將本次累積的 `.agents/skills/travel-vlog-pipeline/`（v1.1）、`src/`（九州 V1–V3 與北陸 V1–V2 分鏡腳本）、`architecture.md` 與所有交接文件提交為正式 Commit（大型 `work/` 中繼檔已由 `.gitignore` 排除）。
+3. **（選用）清理 `work/` 大型中繼檔釋放硬碟空間**：若確認《九州之旅》V3 與《日本北陸冬之旅》V2 皆無須局部重跑，可清空 `work/` 目錄（保留 `src/` 與 `.agents/skills/` 即可隨時重建）。
+4. **（選用）套用 `travel-vlog-pipeline`（v1.1）製作下一支旅遊影片**：處理新旅遊素材資料夾時，直接載入 `.agents/skills/travel-vlog-pipeline/SKILL.md`，支援快速樣版→CRF 18 正式版、底部硬字幕燒錄、右上角標與混合幀率物理慢動作。
+5. **（選用）環境與安全性維護**：視需要執行 `winget upgrade Gyan.FFmpeg` 升級至 8.1.2+（修復 `CVE-2026-8461`）；若未來需語音／歌詞自動辨識再安裝 `faster-whisper`。

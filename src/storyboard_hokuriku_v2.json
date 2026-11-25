@@ -1,0 +1,175 @@
+{
+  "project": "日本北陸冬之旅 5日全紀錄 正式版 V2（P0-P2 全套升級：CRF 18＋物理慢動作＋電影硬字幕）",
+  "music_path": "E:\\adobe\\poto\\日本北陸\\旅遊合掌村.mp3",
+  "music_duration_s": 240.0,
+  "work_output_video": "e:\\2026andigravity2\\038-剪輯影片\\work\\hokuriku\\build_v2\\日本北陸冬之旅_5日全紀錄_正式版_v2.mp4",
+  "work_output_preview": "e:\\2026andigravity2\\038-剪輯影片\\work\\hokuriku\\build_v2\\日本北陸冬之旅_5日全紀錄_正式版_v2_preview.png",
+  "work_output_srt": "e:\\2026andigravity2\\038-剪輯影片\\work\\hokuriku\\build_v2\\日本北陸冬之旅_5日全紀錄_正式版_v2.srt",
+  "final_output_video": "E:\\adobe\\poto\\日本北陸冬之旅_5日全紀錄_正式版_v2.mp4",
+  "final_output_preview": "E:\\adobe\\poto\\日本北陸冬之旅_5日全紀錄_正式版_v2_preview.png",
+  "final_output_srt": "E:\\adobe\\poto\\日本北陸冬之旅_5日全紀錄_正式版_v2.srt",
+  "video_spec": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "fit": "crop",
+    "export_crf": 18,
+    "export_fast": false
+  },
+  "font_file": "C:\\Windows\\Fonts\\msjhbd.ttc",
+  "burn_subtitles": {
+    "enabled": true,
+    "language": "zh",
+    "font": "Microsoft JhengHei",
+    "fonts_dir": "C:\\Windows\\Fonts",
+    "font_size": 16,
+    "color": "FFFFFF",
+    "outline_color": "000000",
+    "outline": 1.5,
+    "shadow": 1,
+    "bold": true,
+    "position": "bottom",
+    "margin": 16,
+    "max_lines": 2,
+    "animate": "fade",
+    "box": false
+  },
+  "cold_open_subtitle": "穿越日本北陸銀白雪國，遇見最璀璨的冬日星光",
+  "title_card": {
+    "text": "日本北陸冬之旅",
+    "subtitle": "五日雪國與光海紀行",
+    "duration": 3.0,
+    "gradient": "0x0c192c:0x1e3a5f",
+    "angle": 135,
+    "font_size": 112
+  },
+  "cold_open": [
+    {
+      "day": "0206",
+      "index": 120,
+      "dur": 1.2,
+      "note": "Hook 1 (flow=0.304): 惠那峽雪谷翡翠湖與鮮紅鐵橋"
+    },
+    {
+      "day": "0207",
+      "index": 46,
+      "start_override": 103.0,
+      "dur": 1.2,
+      "note": "Hook 2 (flow=0.323): 新穗高空中纜車俯瞰銀白雪谷"
+    },
+    {
+      "day": "0208",
+      "index": 133,
+      "dur": 1.2,
+      "note": "Hook 3 (flow=0.443): 名花之里夢幻冰藍星光隧道"
+    }
+  ],
+  "day_transition": {
+    "type": "fade",
+    "duration": 0.5
+  },
+  "days": [
+    {
+      "day": "0205",
+      "name": "Day 1｜啟程・飛抵名古屋",
+      "clips": [
+        {"index": 2, "dur": 2.8, "subtitle": "晴空相伴，準備出發前往日本北陸", "note": "flow=0.114 藍天啟程"},
+        {"index": 18, "dur": 2.8, "location": "台灣 · 飛往名古屋", "subtitle": "搭乘虎航直飛名古屋，展開五日冬日冒險", "note": "flow=0.000 虎航名古屋報到"},
+        {"index": 33, "dur": 2.6, "note": "flow=0.000 候機藍天窗景"},
+        {"index": 40, "dur": 2.8, "subtitle": "候機室滿懷期待，準備迎接銀白雪世界", "note": "flow=0.000 候機室旅伴"},
+        {"index": 51, "dur": 3.0, "subtitle": "越過雲海，降落冬日的日本中部", "note": "flow=0.082 機艙啟程"},
+        {"index": 71, "dur": 3.2, "location": "日本中部 · 首夜下榻", "subtitle": "抵達溫暖飯店，卸下行囊稍作歇息", "note": "flow=0.081 飯店溫馨大廳"},
+        {"index": 78, "dur": 3.0, "subtitle": "首夜必逛日本超市，琳瑯滿目的零食飲品", "note": "flow=0.136 超市零食貨架"},
+        {"index": 86, "dur": 3.4, "subtitle": "微涼的日本街頭夜色，明日正式啟程", "note": "flow=0.518 名古屋首夜街景"}
+      ]
+    },
+    {
+      "day": "0206",
+      "name": "Day 2｜國寶松本城 × 惠那峽雪景遊船",
+      "color_grade": {"exposure": 0.04, "contrast": 1.05, "saturation": 1.07},
+      "clips": [
+        {"index": 8, "dur": 3.4, "start_override": 0.8, "stabilize": true, "location": "長野 · 國寶松本城", "subtitle": "晴空下的松本城護城河與雪吊古松，氣勢非凡", "note": "P0替換: 無遮擋松本城庭園+stab"},
+        {"index": 11, "dur": 2.8, "stabilize": true, "subtitle": "手握國寶松本城門票，走進四百年歷史名城", "note": "flow=0.754+stab 門票特寫"},
+        {"index": 12, "dur": 4.4, "start_override": 2.0, "subtitle": "冬陽灑落黑瓦白牆天守閣，每一幕都像明信片", "note": "flow=0.178 Castlegram 國寶松本城全景"},
+        {"index": 48, "dur": 3.0, "location": "溫泉旅館 · 日式會席", "subtitle": "夜晚品嚐豐盛溫泉會席，熱騰騰鍋物暖胃又暖心", "note": "flow=0.518 溫泉旅館熱鍋"},
+        {"index": 54, "dur": 3.0, "subtitle": "在傳統和室與旅伴舉杯歡聚，細味日式款待", "note": "flow=0.006 和室歡聚晚餐"},
+        {"index": 92, "dur": 3.0, "location": "岐阜 · 惠那峽", "subtitle": "一夜大雪紛飛，山谷換上夢幻銀白新裝", "note": "flow=0.284 雪中旅巴"},
+        {"index": 114, "dur": 3.6, "subtitle": "登上惠那峽遊覽船，駛入靜謐的翡翠雪谷", "note": "flow=0.367 惠那峽翡翠湖雪崖"},
+        {"index": 115, "dur": 3.4, "subtitle": "兩岸奇岩覆滿白雪，與碧綠湖水相映成畫", "note": "flow=0.237 惠那峽雪谷航行"},
+        {"index": 117, "dur": 3.6, "note": "flow=0.291 惠那峽開闊峽谷"},
+        {"index": 119, "dur": 3.6, "subtitle": "船行水墨般的峽谷之間，時間彷彿慢了下來", "note": "flow=0.339 惠那峽靜謐湖面"},
+        {"index": 120, "dur": 5.0, "location": "岐阜 · 惠那峽紅橋", "subtitle": "鮮紅鐵橋橫跨銀白山谷，成為這趟旅程難忘風景", "note": "flow=0.304 Hero紅橋雪景"},
+        {"index": 121, "dur": 3.4, "note": "flow=0.208 惠那峽雪林倒影"},
+        {"index": 126, "dur": 3.0, "location": "惠那峽 · 湖樂園", "subtitle": "下船享用道地日式鍋物午餐，驅走冬日寒意", "note": "flow=0.393 湖樂園午餐"},
+        {"index": 142, "dur": 3.4, "subtitle": "漫步在細雪飄落的木造街角，感受靜謐雪鄉", "note": "flow=0.455 雪地木屋老街"}
+      ]
+    },
+    {
+      "day": "0207",
+      "name": "Day 3｜新穗高雪山纜車 × 金澤兼六園雪吊",
+      "color_grade": {"exposure": 0.05, "contrast": 1.06, "saturation": 1.08},
+      "clips": [
+        {"index": 1, "dur": 3.0, "location": "奧飛驒 · 銀白清晨", "subtitle": "拉開窗簾，迎接被厚雪擁抱的北陸早晨", "note": "flow=0.174 清晨窗外雪原"},
+        {"index": 8, "dur": 2.8, "subtitle": "享用豐盛日式早餐，為高山賞雪之旅補充滿滿能量", "note": "flow=0.219 飯店暖心早餐"},
+        {"index": 18, "dur": 3.0, "subtitle": "窗外松林掛滿白雪，宛如置身童話雪國", "note": "flow=0.013 積雪松林與飯店"},
+        {"index": 31, "dur": 3.8, "location": "岐阜 · 新穗高纜車", "subtitle": "搭乘雙層空中纜車，一路攀升穿越滿山霧凇雪林", "note": "flow=0.624 高空俯瞰霧凇"},
+        {"index": 43, "dur": 3.4, "subtitle": "雲霧繚繞阿爾卑斯山谷，壯闊雪景盡收眼底", "note": "flow=0.145 纜車站眺望雪谷"},
+        {"index": 45, "dur": 3.6, "subtitle": "俯瞰銀白雪坡與深谷，感受北阿爾卑斯的震撼", "note": "flow=0.407 雲端俯瞰雪坡"},
+        {"index": 46, "dur": 4.6, "start_override": 103.0, "subtitle": "纜車穿梭雪霧雲端，彷彿飛翔在白色秘境之上", "note": "flow=0.323 Hero雪谷塔台"},
+        {"index": 83, "dur": 3.0, "location": "石川 · 金澤兼六園", "subtitle": "午後走進日本三大名園之一，冬季限定的兼六園", "note": "flow=0.563 積雪古松特寫"},
+        {"index": 90, "dur": 4.4, "subtitle": "經典雪吊為百年古松撐起傘幕，勾勒絕美水墨冬景", "note": "flow=0.124 Hero兼六園雪吊"},
+        {"index": 93, "dur": 3.2, "subtitle": "踏著鬆軟白雪漫步庭園，每一步都是詩意風景", "note": "flow=0.517 兼六園雪中漫步"},
+        {"index": 97, "dur": 3.0, "subtitle": "雪地裡燦爛的笑容，是旅途中最溫暖的畫面", "note": "flow=0.335 雪中開心笑臉"},
+        {"index": 108, "dur": 3.2, "subtitle": "撐起透明雨傘，在紛飛細雪中悠閒前行", "note": "flow=0.181 雪中撐傘漫步"},
+        {"index": 110, "dur": 3.2, "subtitle": "走進古色古香的雪中老街，感受北陸獨有韻味", "note": "flow=0.303 漫步銀白古街"},
+        {"index": 135, "dur": 3.0, "location": "金澤 · 暖心居酒屋", "subtitle": "夜幕降臨，鑽進暖黃燈光的居酒屋品嚐地道美味", "note": "flow=0.104 日式居酒屋晚餐"},
+        {"index": 138, "dur": 3.0, "subtitle": "熱氣騰騰的佳餚配著笑聲，洗去整日奔波的疲憊", "note": "flow=0.021 居酒屋聚餐氛圍"},
+        {"index": 154, "dur": 2.8, "note": "flow=0.230 夜晚商場過場"}
+      ]
+    },
+    {
+      "day": "0208",
+      "name": "Day 4｜飛驒雪原 × 熱田神宮 × 名花之里光海 × 名古屋夜食",
+      "clips": [
+        {"index": 8, "dur": 2.8, "subtitle": "滋滋作響的日式早膳，開啟第四天的精彩行程", "note": "flow=0.017 日式鐵板早餐"},
+        {"index": 13, "dur": 2.8, "note": "flow=0.405 豐盛晨間會席"},
+        {"index": 38, "dur": 4.0, "start_override": 64.0, "location": "岐阜 · 北陸雪原", "subtitle": "屋簷掛滿晶瑩冰柱，冬陽映照無邊銀白森林", "note": "flow=0.276 冰柱陽光雪林"},
+        {"index": 47, "dur": 3.2, "subtitle": "在厚厚白雪前留影，定格北陸最純粹的冬天", "note": "flow=0.544 雪原旅伴合影"},
+        {"index": 49, "dur": 4.2, "subtitle": "遼闊雪山與山谷綿延天際，壯麗得令人屏息", "note": "flow=0.084 Hero雪山山谷全景"},
+        {"index": 80, "dur": 3.4, "location": "名古屋 · 熱田神宮", "subtitle": "午後來到名古屋熱田神宮，感受千年古木的靜謐莊嚴", "note": "flow=0.499 熱田神宮廣場"},
+        {"index": 89, "dur": 3.2, "subtitle": "虔誠參拜祈願，為這趟旅程留下一份平靜祝福", "note": "flow=0.633 熱田神宮社殿"},
+        {"index": 91, "dur": 3.2, "note": "flow=0.472 古木涼亭幽景"},
+        {"index": 114, "dur": 4.0, "location": "三重 · 名花之里", "subtitle": "暮色降臨名花之里，藍調水影點亮夢幻冬季燈海", "note": "flow=0.097 藍調古建築倒影"},
+        {"index": 115, "dur": 3.4, "note": "flow=0.048 名花之里暮色點燈"},
+        {"index": 122, "dur": 5.2, "start_override": 72.0, "stabilize": true, "location": "名花之里 · 光之隧道", "subtitle": "漫步在百萬顆金黃燈海織就的光之隧道，浪漫至極", "note": "flow=0.868+stab Hero金色隧道"},
+        {"index": 123, "dur": 3.6, "subtitle": "璀璨星光鋪滿整座山丘，如夢似幻的夜間奇景", "note": "flow=0.635 光雕山丘"},
+        {"index": 124, "dur": 4.8, "start_override": 4.5, "location": "名花之里 · 光雕富士山", "subtitle": "壯觀的藍海光雕與發光富士山，點亮冬夜最高潮", "note": "flow=0.507 Hero光雕富士山"},
+        {"index": 131, "dur": 3.0, "note": "flow=0.342 夜色暖燈古宅"},
+        {"index": 133, "dur": 4.0, "subtitle": "穿梭冰藍星光長廊，彷彿墜入銀河深處", "note": "flow=0.443 冰藍星光隧道"},
+        {"index": 175, "dur": 2.8, "location": "名古屋 · 一蘭拉麵", "subtitle": "宵夜來到名古屋榮商圈，朝聖人氣一蘭拉麵", "note": "flow=0.122 一蘭空位看板"},
+        {"index": 187, "dur": 3.4, "start_override": 11.2, "subtitle": "濃郁豚骨湯頭配上一口拉麵，冬夜最奢侈的滿足", "note": "P0替換: 純淨一蘭黑碗夾麵特寫"},
+        {"index": 198, "dur": 3.2, "location": "名古屋 · 榮商圈夜遊", "subtitle": "五光十色的名古屋不夜城，熱鬧氣氛意猶未盡", "note": "flow=0.590 名古屋夜景"},
+        {"index": 206, "dur": 3.4, "subtitle": "走進唐吉訶德與藥妝店，開心採買滿滿伴手禮", "note": "flow=0.235 唐吉訶德採購"}
+      ]
+    },
+    {
+      "day": "0209",
+      "name": "Day 5｜京都宇治平等院 × 臨空城摩天輪 × 滿載歸賦",
+      "clips": [
+        {"index": 21, "dur": 3.2, "location": "京都 · 宇治", "subtitle": "最終日放晴，迎著湛藍天空來到茶香四溢的宇治", "note": "flow=0.000 晴朗宇治藍天"},
+        {"index": 22, "dur": 3.0, "subtitle": "漫步古意盎然的表參道，空氣中飄散淡淡抹茶香氣", "note": "flow=0.167 宇治表參道"},
+        {"index": 34, "dur": 4.0, "start_override": 11.5, "slowmo": true, "slowmo_factor": 0.6, "stabilize": true, "location": "京都 · 平等院鳳凰堂", "subtitle": "踏入世界文化遺產平等院，欣賞千年鳳凰堂優雅風華", "note": "P0+P2: 無遮擋鳳凰堂藍天 0.6x物理慢動作+stab"},
+        {"index": 41, "dur": 3.4, "start_override": 7.0, "slowmo": true, "slowmo_factor": 0.6, "subtitle": "冬陽灑落朱紅鐘樓與飛簷，莊嚴與柔美完美交織", "note": "P0+P2: flow=0.000 純淨晴空古剎 0.6x物理慢動作"},
+        {"index": 35, "dur": 3.0, "note": "flow=0.565 平等院庭園晴空"},
+        {"index": 40, "dur": 3.0, "subtitle": "朱紅鐘樓佇立藍天之下，為古都巡禮添上一筆鮮亮色彩", "note": "flow=0.380 朱紅鐘樓仰拍"},
+        {"index": 50, "dur": 3.4, "location": "大阪 · 臨空城 Outlet", "subtitle": "午後抵達臨空城 Outlet，蔚藍天際襯托巨型摩天輪", "note": "flow=0.441 臨空城天橋摩天輪"},
+        {"index": 51, "dur": 4.0, "start_override": 2.0, "slowmo": true, "slowmo_factor": 0.6, "subtitle": "海風輕拂與陽光相伴，享受歸國前最後的悠閒採買", "note": "P2: flow=0.551 晴空摩天輪 0.6x物理慢動作"},
+        {"index": 82, "dur": 3.4, "slowmo": true, "slowmo_factor": 0.6, "subtitle": "耀眼冬陽照亮歐風廣場，把好心情裝進行李箱", "note": "P2: flow=0.020 逆光耀眼Outlet 0.6x物理慢動作"},
+        {"index": 95, "dur": 3.2, "location": "臨空城 · かつ喜豬排", "subtitle": "以金黃酥脆的日式炸豬排大餐，為旅程畫下美味句點", "note": "flow=0.159 金黃炸豬排定食"},
+        {"index": 114, "dur": 3.4, "location": "大阪 · 關西國際機場", "subtitle": "告別晴朗的關西空港，帶著滿滿雪國記憶準備返航", "note": "flow=0.504 關西機場晴空"},
+        {"index": 131, "dur": 3.2, "subtitle": "每一幀風景與歡笑，都將成為心底最珍貴的收藏", "note": "flow=0.402 出境大廳"},
+        {"index": 151, "dur": 4.8, "subtitle": "日本北陸五日冬之旅，期待下一次再出發", "note": "flow=0.335 機艙溫暖返航"}
+      ]
+    }
+  ]
+}

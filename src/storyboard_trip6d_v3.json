@@ -1,0 +1,155 @@
+{
+  "project": "九州之旅 6日全紀錄 正式版 V3 (P0-P4 全餐)",
+  "music_path": "E:\\adobe\\poto\\日本九州\\1012\\麥田快門.mp3",
+  "music_duration_s": 176.32,
+  "work_output_video": "e:\\2026andigravity2\\038-剪輯影片\\work\\trip_v3\\九州之旅_6日全紀錄_正式版_v3.mp4",
+  "work_output_preview": "e:\\2026andigravity2\\038-剪輯影片\\work\\trip_v3\\九州之旅_6日全紀錄_正式版_v3_preview.png",
+  "work_output_srt": "e:\\2026andigravity2\\038-剪輯影片\\work\\trip_v3\\九州之旅_6日全紀錄_正式版_v3.srt",
+  "final_output_video": "E:\\adobe\\poto\\九州之旅_6日全紀錄_正式版_v3.mp4",
+  "final_output_preview": "E:\\adobe\\poto\\九州之旅_6日全紀錄_正式版_v3_preview.png",
+  "final_output_srt": "E:\\adobe\\poto\\九州之旅_6日全紀錄_正式版_v3.srt",
+  "video_spec": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 25,
+    "fit": "crop",
+    "export_crf": 18,
+    "export_fast": false
+  },
+  "font_file": "C:\\Windows\\Fonts\\msjhbd.ttc",
+  "title_card": {
+    "text": "九州之旅",
+    "duration": 3.0,
+    "gradient": "0x0f172a:0x1e3a5f",
+    "angle": 135,
+    "font_size": 116
+  },
+  "cold_open": [
+    {
+      "day": "1012",
+      "index": 29,
+      "start_override": 2.0,
+      "dur": 1.2,
+      "crop": {"x": 760, "y": 60, "width": 1984, "height": 1116},
+      "note": "Hook 1: 純淨七彩風鈴隧道（無手機裁切版）"
+    },
+    {
+      "day": "1012",
+      "index": 79,
+      "dur": 1.2,
+      "note": "Hook 2: 糸島白色天國階梯與蔚藍大海"
+    },
+    {
+      "day": "1016",
+      "index": 12,
+      "dur": 1.2,
+      "note": "Hook 3: 雄偉熊本城黑瓦天守閣"
+    }
+  ],
+  "day_transition": {
+    "type": "fade",
+    "duration": 0.5
+  },
+  "days": [
+    {
+      "day": "1011",
+      "name": "Day 1｜福岡啟程",
+      "clips": [
+        {"index": 2, "dur": 3.0, "note": "飛機機艙窗景平穩啟程"},
+        {"index": 12, "dur": 3.0, "location": "福岡 · 博多", "note": "抵達福岡機場5號行李轉盤"},
+        {"index": 19, "dur": 2.6, "note": "明亮機場大廳漫步"},
+        {"index": 27, "dur": 2.8, "note": "日本泡麵貨架"},
+        {"index": 29, "dur": 3.0, "note": "日本超市熟食燈海"},
+        {"index": 30, "dur": 2.6, "note": "超市逛街生活感"}
+      ]
+    },
+    {
+      "day": "1012",
+      "name": "Day 2｜祐德稻荷與糸島海岸",
+      "clips": [
+        {"index": 10, "dur": 3.0, "note": "暖色木盤豐盛早餐"},
+        {"index": 20, "dur": 2.8, "note": "神社藍天綠樹參道"},
+        {"index": 23, "dur": 4.2, "slowmo": true, "location": "佐賀 · 祐德稻荷神社", "note": "Hero 0.5x慢動作: 祐德稻荷朱紅樓門"},
+        {"index": 26, "dur": 3.2, "note": "Hero: 神社本殿與藍天"},
+        {
+          "index": 29,
+          "dur": 4.2,
+          "start_override": 2.8,
+          "slowmo": true,
+          "crop": {"x": 760, "y": 60, "width": 1984, "height": 1116},
+          "note": "Hero P0修復+0.5x慢動作: 純淨七彩風鈴隧道"
+        },
+        {"index": 62, "dur": 3.2, "note": "參天巨木與藍天白雲"},
+        {"index": 66, "dur": 3.4, "location": "福岡 · 糸島海岸", "note": "Hero: 糸島無敵藍天海岸"},
+        {"index": 68, "dur": 2.6, "note": "鮮黃販賣機對比藍天"},
+        {"index": 78, "dur": 3.4, "note": "Hero: 糸島海濱棕櫚大道"},
+        {"index": 79, "dur": 4.0, "slowmo": true, "note": "Hero 0.5x慢動作: 白色天國階梯"},
+        {"index": 97, "dur": 2.8, "note": "溫馨日式吧台美食"},
+        {"index": 119, "dur": 2.8, "note": "霓虹閃耀日本夜巷"}
+      ]
+    },
+    {
+      "day": "1013",
+      "name": "Day 3｜關門大橋、門司港與太宰府",
+      "clips": [
+        {"index": 21, "dur": 2.8, "note": "藍天下的傳統神社"},
+        {"index": 24, "dur": 3.0, "note": "雄偉神社與白雲藍天"},
+        {"index": 29, "dur": 2.8, "note": "紅白神社與晴空"},
+        {"index": 40, "dur": 3.6, "location": "山口 · 關門大橋", "note": "Hero: 關門大橋壯觀仰角"},
+        {"index": 42, "dur": 2.8, "note": "關門海峽蔚藍海景"},
+        {"index": 44, "dur": 2.8, "note": "門司港海濱廣場"},
+        {"index": 45, "dur": 4.0, "slowmo": true, "location": "北九州 · 門司港", "note": "Hero 0.5x慢動作: 門司港歐風港灣"},
+        {"index": 48, "dur": 2.8, "note": "門司港旅伴開心微笑"},
+        {"index": 70, "dur": 3.0, "location": "福岡 · 太宰府天滿宮", "note": "太宰府天滿宮大鳥居"},
+        {"index": 73, "dur": 3.2, "note": "太宰府古木參道本殿"},
+        {"index": 102, "dur": 3.0, "note": "居酒屋生啤酒與串燒"},
+        {"index": 103, "dur": 3.0, "note": "居酒屋美食近景"}
+      ]
+    },
+    {
+      "day": "1014",
+      "name": "Day 4｜由布院湯之坪童話小鎮",
+      "color_grade": {"exposure": 0.06, "contrast": 1.06, "saturation": 1.08},
+      "clips": [
+        {"index": 15, "dur": 4.0, "location": "大分 · 由布院", "note": "Hero: 由布院湯之坪與遠山"},
+        {"index": 26, "dur": 3.0, "note": "日式暖簾小店特寫"},
+        {"index": 31, "dur": 3.4, "note": "由布院巷弄山景"},
+        {"index": 33, "dur": 3.2, "stabilize": true, "note": "綠蔭紅花與日式建築（vidstab穩像）"},
+        {"index": 35, "dur": 3.0, "stabilize": true, "note": "暖光木質主題館（vidstab穩像）"}
+      ]
+    },
+    {
+      "day": "1015",
+      "name": "Day 5｜高千穗峽谷與熊本熊電車",
+      "clips": [
+        {"index": 6, "dur": 2.8, "note": "林間觀景亭與綠意"},
+        {"index": 13, "dur": 2.8, "note": "神社大廳日光垂簾"},
+        {"index": 20, "dur": 3.0, "note": "陽光穿透高聳密林"},
+        {"index": 27, "dur": 4.6, "slowmo": true, "location": "宮崎 · 高千穗峽", "note": "Hero 0.5x慢動作: 彩虹光暈瀑布峽谷"},
+        {"index": 31, "dur": 2.8, "note": "峽谷綠橋清溪漫步"},
+        {"index": 43, "dur": 2.6, "note": "藍天現代火車站月台"},
+        {"index": 44, "dur": 2.6, "note": "鐵道月台候車"},
+        {"index": 47, "dur": 2.6, "note": "月台俯瞰鐵道藍天"},
+        {"index": 48, "dur": 2.8, "location": "熊本 · 熊本熊電車", "note": "Detail: 熊本熊彩繪電車現身"},
+        {"index": 50, "dur": 3.6, "note": "Hero: 熊本熊萌熊車廂歡樂搭乘"},
+        {"index": 59, "dur": 2.6, "note": "夕陽彩雲下的熊本大道"},
+        {"index": 60, "dur": 2.8, "note": "歐風紅磚夕陽街角"}
+      ]
+    },
+    {
+      "day": "1016",
+      "name": "Day 6｜熊本城天守閣與溫馨落幕",
+      "color_grade": {"exposure": 0.08, "contrast": 1.07, "saturation": 1.10},
+      "clips": [
+        {"index": 9, "dur": 2.8, "note": "熊本城傳統瓦頂城垣"},
+        {"index": 11, "dur": 2.8, "note": "城垣展望與旅伴"},
+        {"index": 12, "dur": 4.6, "slowmo": true, "location": "熊本 · 熊本城", "note": "Hero 0.5x慢動作: 熊本城黑瓦天守閣全景"},
+        {"index": 15, "dur": 2.8, "note": "館內發光城郭模型特寫"},
+        {"index": 31, "dur": 2.8, "note": "熊本城空中綠蔭長橋"},
+        {"index": 32, "dur": 4.0, "note": "Hero: 展望走廊眺望群山雲海"},
+        {"index": 35, "dur": 2.8, "note": "城彩苑熱鬧人群"},
+        {"index": 41, "dur": 4.82, "note": "溫馨木質咖啡甜點店穩重落幕"}
+      ]
+    }
+  ]
+}

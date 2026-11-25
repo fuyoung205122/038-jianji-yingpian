@@ -1,0 +1,106 @@
+{
+  "project": "九州之旅 1012 五幕敘事精選樣版 (方案 B)",
+  "source_dir": "E:\\adobe\\poto\\日本九州\\1012",
+  "music_path": "E:\\adobe\\poto\\日本九州\\1012\\麥田快門.mp3",
+  "music_duration_s": 176.32,
+  "output_video": "E:\\adobe\\poto\\九州之旅_1012_樣版.mp4",
+  "output_preview": "E:\\adobe\\poto\\九州之旅_1012_樣版_preview.png",
+  "video_spec": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 25,
+    "fit": "crop",
+    "fast": true
+  },
+  "title_card": {
+    "text": "九州之旅",
+    "duration": 3.0,
+    "gradient": "0x0f172a:0x1e3a5f",
+    "angle": 135,
+    "font_file": "C:\\Windows\\Fonts\\msjhbd.ttc",
+    "font_size": 116
+  },
+  "act_transition": {
+    "type": "fade",
+    "duration": 0.5
+  },
+  "acts": [
+    {
+      "act": 1,
+      "name": "清晨啟程與早餐",
+      "clips": [
+        {"index": 3, "dur": 3.2, "note": "清晨藍光大廳集合"},
+        {"index": 10, "dur": 3.8, "note": "豐盛木盤早餐特寫"},
+        {"index": 12, "dur": 3.5, "note": "享用早餐生活感"},
+        {"index": 16, "dur": 3.4, "note": "溫暖飯店大廳出發"},
+        {"index": 17, "dur": 3.4, "note": "車站出發"},
+        {"index": 18, "dur": 4.0, "note": "清晨藍天街道與旅伴"}
+      ]
+    },
+    {
+      "act": 2,
+      "name": "祐德稻荷神社（主高潮）",
+      "clips": [
+        {"index": 20, "dur": 3.6, "note": "藍天綠樹參道"},
+        {"index": 22, "dur": 3.6, "note": "參天巨木入口"},
+        {"index": 23, "dur": 4.5, "note": "Hero: 朱紅樓門與本殿全景"},
+        {"index": 24, "dur": 3.4, "note": "華麗神社木雕拱門"},
+        {"index": 26, "dur": 4.0, "note": "Hero: 神社本殿與藍天"},
+        {"index": 28, "dur": 3.4, "note": "陽光神社庭園與旅伴"},
+        {"index": 29, "dur": 4.5, "note": "Hero: 繽紛風鈴隧道"},
+        {"index": 33, "dur": 3.0, "note": "綠蔭紅橋鳥居"},
+        {"index": 35, "dur": 3.4, "note": "藍天白牆紅柱神社"},
+        {"index": 37, "dur": 3.6, "note": "Hero: 御本殿宏偉側拍"},
+        {"index": 38, "dur": 3.0, "note": "玻璃電梯與紅樓"},
+        {"index": 39, "dur": 3.4, "note": "大鳥居回望參道"},
+        {"index": 41, "dur": 3.4, "note": "食券機點餐特寫"},
+        {"index": 43, "dur": 3.2, "note": "大紅鳥居與商店街口"},
+        {"index": 45, "dur": 3.2, "note": "土產商店街漫步"}
+      ]
+    },
+    {
+      "act": 3,
+      "name": "森林秘境與日光步道",
+      "clips": [
+        {"index": 51, "dur": 4.0, "note": "林蔭小徑漫步"},
+        {"index": 53, "dur": 3.8, "note": "藍天下旅伴互動"},
+        {"index": 56, "dur": 4.0, "note": "微秋翠綠樹冠"},
+        {"index": 58, "dur": 4.8, "note": "Hero: 高聳杉木大道"},
+        {"index": 60, "dur": 4.0, "note": "日式木屋與光斑"},
+        {"index": 62, "dur": 3.8, "note": "參天巨木與藍天"}
+      ]
+    },
+    {
+      "act": 4,
+      "name": "糸島湛藍海岸與日暮",
+      "clips": [
+        {"index": 65, "dur": 3.8, "note": "海濱棕櫚公路"},
+        {"index": 66, "dur": 3.8, "note": "湛藍海岸入口"},
+        {"index": 68, "dur": 3.2, "note": "Detail: 鮮黃販賣機對比藍天"},
+        {"index": 69, "dur": 3.6, "note": "海濱棕櫚道散步"},
+        {"index": 76, "dur": 5.2, "note": "Hero: 棕櫚樹鞦韆與大海"},
+        {"index": 77, "dur": 3.8, "note": "極致蔚藍海天"},
+        {"index": 78, "dur": 4.6, "note": "Hero: 海濱沙灘棕櫚大道"},
+        {"index": 79, "dur": 5.0, "note": "Hero: 白色天國階梯與海灘"},
+        {"index": 83, "dur": 4.0, "note": "夕陽藍天旅伴離場過場"}
+      ]
+    },
+    {
+      "act": 5,
+      "name": "都市璀璨夜景與深夜美食",
+      "clips": [
+        {"index": 87, "dur": 3.2, "note": "現代車站大廳華燈初上"},
+        {"index": 92, "dur": 4.6, "note": "Hero: 車站廣場璀璨夜景"},
+        {"index": 94, "dur": 3.2, "note": "松屋天婦羅暖色燈籠"},
+        {"index": 97, "dur": 3.2, "note": "日式吧台美食上桌"},
+        {"index": 100, "dur": 3.6, "note": "Detail: 金黃炸天婦羅特寫"},
+        {"index": 105, "dur": 3.2, "note": "閃亮燈飾拱廊街景"},
+        {"index": 119, "dur": 3.2, "note": "霓虹閃耀日本夜巷"},
+        {"index": 121, "dur": 3.2, "note": "深夜居酒屋街角煙火氣"},
+        {"index": 123, "dur": 3.4, "note": "夜間斑馬線與車站霓虹"},
+        {"index": 125, "dur": 3.2, "note": "暖黃繁華商店街"},
+        {"index": 126, "dur": 5.92, "note": "Hero: 深夜車站平靜漫步落幕"}
+      ]
+    }
+  ]
+}
