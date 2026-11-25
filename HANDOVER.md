@@ -1,7 +1,7 @@
 # Project Handover
 
 ## Project Summary
-`038-剪輯影片` 是以本機全域 `ffmpeg-skill`（v4.7.1）與 Python 3 自動化腳本為核心的專業旅遊 Vlog 剪輯專案。目前已完成《九州之旅》單日（1012）與 **6 日全紀錄（1011～1016，441 支原始素材 / 138.55 GB）** 的多輪專業迭代，交付 **V3 電影級高畫質正式版（92 / 100 分）**、**無損軟字幕版** 與 **單層大字旅程硬字幕＋右上地標正式版**，並將整套實戰管線封裝為可重用的專案層級 Skill **`travel-vlog-pipeline`**。
+`038-剪輯影片` 是以本機全域 `ffmpeg-skill`（v4.7.1）與 Python 3 自動化腳本為核心的專業旅遊／生活 Vlog 剪輯專案。目前已完成《九州之旅》單日（1012）與 6 日全紀錄（V3 正式版 92/100 分，含單層硬字幕版與無損軟字幕版）、《日本北陸冬之旅》V2 正式版，以及 **《2020 生活紀事・四季家庭精選》（`D:\素材\2020`，491 支素材 / 61.8 GB，93 / 100 分）** 的完整製作與交付，並維護專案層級 Skill **`travel-vlog-pipeline`**。
 
 ## Completed Work
 1. **九州 1012 單日五幕精選樣版**：掃描 128 支素材建立 5 張視覺聯絡圖，篩選 47 支精華，交付 `E:\adobe\poto\九州之旅_1012_樣版.mp4`。
@@ -25,8 +25,8 @@
 - Git 版本紀錄：已同步提交最新腳本、分鏡、Skill 與交接文件。
 
 ## Next Steps
-1. **最終發布與 Git Commit**：確認 `E:\adobe\poto\九州之旅_6日全紀錄_正式版_v3_硬字幕.mp4` 滿意即可上傳 YouTube，並將 `.agents/`、`src/`、`architecture.md` 與交接文件提交 Git Commit。
-2. **套用 `travel-vlog-pipeline` 製作下一趟旅遊影片**：未來處理新素材資料夾（如 `E:\adobe\poto\日本北陸`）時，直接依 `.agents/skills/travel-vlog-pipeline/SKILL.md` 執行標準 6 階段管線。
+1. **確認最新成片並準備發布**：檢視 `E:\adobe\poto\2020生活紀事_四季精選_正式版.mp4`（3:34.4，93/100 分，單層 52 句繁中硬字幕＋右上月份地標）與 `E:\adobe\poto\九州之旅_6日全紀錄_正式版_v3_硬字幕.mp4`。如需調整《2020 生活紀事》台詞或更換備選配樂（`work/life2020/music/Windswept.mp3` 或 `Life_of_Riley.mp3`），修改 `src/storyboard_life2020_v1.json` 搭配 `--resume` 即可快速重產。
+2. **套用 `travel-vlog-pipeline` 製作下一支影片**：未來處理 `D:\素材\2021` 或其他旅遊／生活素材資料夾時，直接依 `.agents/skills/travel-vlog-pipeline/SKILL.md`（多層年月目錄可搭配 `src/scan_2020_sheets.py`）執行標準 6 階段管線。
 3. **（選用）空間清理與工具更新**：確認不需中繼檔後可清空 `work/`；視需要執行 `winget upgrade Gyan.FFmpeg` 升級至 8.1.2+。
 
 ## Key Decisions
@@ -43,12 +43,12 @@
 
 ## Important Files
 - **最終交付成品（`E:\adobe\poto\`）**：
-  - `九州之旅_6日全紀錄_正式版_v3_硬字幕.mp4`（推薦最終版：單層大字 23 句旅程硬字幕＋10 個右上地標角標，292.73 MB）
-  - `九州之旅_6日全紀錄_正式版_v3_硬字幕_preview.png`、`九州之旅_6日全紀錄_正式版_v3_旅程字幕.srt`
+  - `2020生活紀事_四季精選_正式版.mp4`（93/100 分：3:34.4、52 句單層繁中硬字幕＋28 個右上月份地標、`-14.04 LUFS / -1.77 dBTP`、401.3 MB）
+  - `2020生活紀事_四季精選_正式版_preview.png`、`2020生活紀事_四季精選_subtitles.srt`
+  - `九州之旅_6日全紀錄_正式版_v3_硬字幕.mp4`（推薦九州最終版：單層大字 23 句旅程硬字幕＋10 個右上地標角標，292.73 MB）
   - `九州之旅_6日全紀錄_正式版_v3_含字幕.mp4`（無損內封軟字幕版，18/18 PASS / 0 WARN）
-  - `九州之旅_6日全紀錄_正式版_v3.mp4`（純右上地標無底部字幕母版）
-- **專案層級 Skill**：`.agents/skills/travel-vlog-pipeline/SKILL.md`、`scripts/`、`examples/`、`references/qc_and_rubric.md`
-- **九州專案實作與設定**：`src/storyboard_trip6d_v3.json`、`src/build_trip_vlog_v3.py`、`src/audit_shake.py`、`src/screen_stable_candidates.py`
+- **專案層級 Skill**：`.agents/skills/travel-vlog-pipeline/SKILL.md`、`scripts/`（含支援 `--resume` 與單鏡頭章節之 `build_vlog_master.py`）、`examples/`、`references/qc_and_rubric.md`
+- **專案實作與分鏡**：`src/scan_2020_sheets.py`、`src/storyboard_life2020_v1.json`、`src/storyboard_trip6d_v3.json`、`src/storyboard_hokuriku_v2.json`
 - **專案管理文件**：`architecture.md`、`progress.md`、`changelog.md`、`next_steps.md`、`HANDOVER.md`
 
 ## Known Issues
@@ -59,5 +59,5 @@
 
 ## Continuation Prompt
 ```text
-早安，這是長期專案「038-剪輯影片」。請先閱讀 HANDOVER.md 與 progress.md 了解最新進度，再查看 next_steps.md 告訴我今天的第一件任務。本專案已完成《九州之旅》V3 正式版（含單層大字硬字幕版與無損軟字幕版），並已建立專案層級 Skill「.agents/skills/travel-vlog-pipeline/SKILL.md」（依賴全域 ffmpeg-skill）；後續若有新的旅遊影片剪輯任務，請優先載入並遵循該專案 Skill 的標準流程。
+早安，這是長期專案「038-剪輯影片」。請先閱讀 HANDOVER.md 與 progress.md 了解最新進度，再查看 next_steps.md 告訴我今天的第一件任務。本專案已完成《九州之旅》V3、《日本北陸冬之旅》V2 與《2020 生活紀事・四季家庭精選》（93/100 分）正式版交付，並維護專案層級 Skill「.agents/skills/travel-vlog-pipeline/SKILL.md」（依賴全域 ffmpeg-skill，且 build_vlog_master.py 已支援 --resume 與單鏡頭章節）；處理 4K/2.7K 素材建議使用 --workers 1 避免併發記憶體上限。
 ```
