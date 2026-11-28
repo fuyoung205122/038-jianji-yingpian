@@ -602,47 +602,60 @@ def main() -> None:
     if isinstance(burn_cfg, bool):
         burn_cfg = {}
 
-    srt_lines: list[str] = []
-    cue_idx = 1
+    srt_cues: list[tuple[float, float, str]] = []
+    tr_dur = float(tr["duration"])
     actual_hook_dur = float((report["steps"].get("cold_open", {}).get("summary") or {}).get("duration_s") or hook_sum)
     if sb.get("cold_open_subtitle") and actual_hook_dur > 0:
-        srt_lines.append(
-            f"{cue_idx}\n{fmt_srt_time(0.2)} --> {fmt_srt_time(max(1.2, actual_hook_dur - 0.35))}\n{sb['cold_open_subtitle']}\n"
-        )
-        cue_idx += 1
+        srt_cues.append((0.2, max(1.2, actual_hook_dur - tr_dur - 0.15), sb["cold_open_subtitle"]))
 
-    title_start = max(0.0, actual_hook_dur - float(tr["duration"])) if actual_hook_dur > 0 else 0.0
+    title_start = max(0.0, actual_hook_dur - tr_dur) if actual_hook_dur > 0 else 0.0
     if tc.get("subtitle"):
-        srt_lines.append(
-            f"{cue_idx}\n{fmt_srt_time(title_start + 0.25)} --> {fmt_srt_time(title_start + float(tc['duration']) - 0.25)}\n{tc['subtitle']}\n"
-        )
-        cue_idx += 1
+        srt_cues.append((title_start + 0.25, title_start + float(tc["duration"]) - tr_dur - 0.15, tc["subtitle"]))
     elif not burn_enabled:
-        srt_lines.append(
-            f"{cue_idx}\n{fmt_srt_time(title_start + 0.1)} --> {fmt_srt_time(title_start + float(tc['duration']) - 0.1)}\n{tc['text']}\n"
-        )
-        cue_idx += 1
+        srt_cues.append((title_start + 0.1, title_start + float(tc["duration"]) - tr_dur - 0.1, tc["text"]))
 
-    t_cursor = title_start + float(tc["duration"]) - float(tr["duration"])
+    t_cursor = title_start + float(tc["duration"]) - tr_dur
     for d_idx, day_obj in enumerate(sb["days"]):
         if d_idx > 0:
-            t_cursor -= float(tr["duration"])
+            t_cursor -= tr_dur
         day_key = day_obj["day"]
         day_t = t_cursor
-        for c in day_obj["clips"]:
+        clips_in_day = day_obj["clips"]
+        has_next_day = d_idx < len(sb["days"]) - 1
+        for c_idx, c in enumerate(clips_in_day):
             tag = f"d{day_key}_{c['index']:03d}"
             dur = float(clip_dur_map.get(tag) or c["dur"])
             sub_txt = c.get("subtitle")
             if not sub_txt and c.get("location") and not burn_enabled:
                 sub_txt = f"📍 {c['location']}"
             if sub_txt:
+                is_last_in_day = c_idx == len(clips_in_day) - 1
+                tail_pad = (tr_dur + 0.18) if (is_last_in_day and has_next_day) else 0.15
                 c_start = day_t + 0.15
-                c_end = day_t + max(1.6, dur - 0.15)
-                srt_lines.append(f"{cue_idx}\n{fmt_srt_time(c_start)} --> {fmt_srt_time(c_end)}\n{sub_txt}\n")
-                cue_idx += 1
+                c_end = day_t + max(1.1, dur - tail_pad)
+                srt_cues.append((c_start, c_end, sub_txt))
             day_t += dur
         actual_day_dur = float((day_reports[d_idx].get("summary") or {}).get("duration_s") or (day_t - t_cursor))
         t_cursor += actual_day_dur
+
+    # Enforce strict monotonic non-overlapping cues (minimum 0.15s clean gap between subtitles)
+    clean_cues: list[tuple[float, float, str]] = []
+    for c_start, c_end, txt in srt_cues:
+        if clean_cues:
+            prev_s, prev_e, prev_txt = clean_cues[-1]
+            if prev_e > c_start - 0.15:
+                clamped_prev_e = max(prev_s + 0.8, c_start - 0.15)
+                clean_cues[-1] = (prev_s, clamped_prev_e, prev_txt)
+                c_start = max(c_start, clamped_prev_e + 0.15)
+        if c_end < c_start + 0.8:
+            c_end = c_start + 0.8
+        clean_cues.append((c_start, c_end, txt))
+
+    srt_lines: list[str] = [
+        f"{idx}\n{fmt_srt_time(cs)} --> {fmt_srt_time(ce)}\n{txt}\n"
+        for idx, (cs, ce, txt) in enumerate(clean_cues, start=1)
+    ]
+    cue_idx = len(clean_cues) + 1
     out_srt.write_text("\n".join(srt_lines), encoding="utf-8")
 
     video_for_audio = master_raw
@@ -726,7 +739,7 @@ def main() -> None:
     report["steps"]["loudness"] = run_skill(
         skill_dir,
         "loudness.py",
-        [str(mixed_path), "-I", "-14", "--tp", "-1", "--overwrite", "-o", str(loud_path), "--json-brief"],
+        [str(mixed_path), "-I", "-14", "--tp", "-1.6", "--overwrite", "-o", str(loud_path), "--json-brief"],
         label="loudnorm",
     )
 

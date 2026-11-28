@@ -1,5 +1,19 @@
 # 變更紀錄 (Changelog)
 
+## [2026-11-28]
+- **尾牙邀請函 V1 經典黑金正式版（15.0s）**：
+  - 新增 `src/yearend_graphics.py` 與 `src/build_yearend_invite.py`，導入 OpenCV 手術式移除範例片低解析燒錄舊字、2× 超取樣 Pillow/NumPy 拉絲燙金字卡與和風青海波邊框、星塵彩帶 `screen` 混合粒子層
+  - 大合照採 `gblur=sigma=35` 暗底＋完整寬度雙層金框 `scale=8000:-1` 零抖動 `zoompan`（1.00x → 1.08x，0 像素裁切）；音訊重組 15s 純器樂喜慶配樂＋9.18s 碰杯歡呼 `-4 dB` Ducking＋兩段式 `loudness.py`（`-14.20 LUFS / -1.39 dBTP`），輸出 `yearend_invite_15s.mp4`（5.99 MB, CRF 20, `bt709/bt709/bt709`, `check.py` 12/12 PASS）與 `qa_preview.jpg`
+- **尾牙邀請函 V2 暖赤金爵士微電影四圖版（18s → 24.0s 升級）**：
+  - 新增 `src/yearend_v2_graphics.py` 與 `src/build_yearend_v2.py`；生成 3 張原創 9:16 電影級和風酒會／金箔刺身／四人香檳碰杯場景圖，並融合 4 張管理本部真實合照（逐張執行暗部提亮 `dark_warm`、去白霧黑階校正 `dehaze`、高光保護「加碼看誠意」大螢幕 `highlight_safe`，自適應 4:3 與 16:9 象牙拍立得畫廊卡且移除不合時宜年度字樣）
+  - 選用 CC BY 4.0 五星酒廊爵士 *Backbay Lounge* 連續 24 秒原曲＋17.55s 碰杯歡呼 Ducking（`-14.15 LUFS / -1.32 dBTP`），輸出 `yearend_invite_v2.mp4`（8.30 MB, 95/100 分, `check.py` 12/12 PASS）與 8 格 `qa_preview_v2.jpg`
+- **尾牙邀請函 V3 日系暖白雜誌快閃四圖版（15s → 21.0s 升級）**：
+  - 新增 `src/yearend_v3_graphics.py` 與 `src/build_yearend_v3.py`；打造淺暖白和紙肌理 × 墨黑襯線 × 朱紅「宴」字印章視覺識別，結合前 3 秒實拍美食快閃 3 連拍、第 2 幕 4 張編號特刊跨頁（`01/04`～`04/04`，視覺自檢階段主動裁除底圖頂部黑天花板修復冷灰帶）、連續 21 秒輕快歡樂 *Life of Riley*（CC BY 4.0）＋14.05s 碰杯歡呼 Ducking（`-14.26 LUFS / -1.36 dBTP`），輸出 `yearend_invite_v3.mp4`（7.71 MB, 96/100 分, `check.py` 12/12 PASS）與 8 格 `qa_preview_v3.jpg`
+- **通用剪輯品管 Skill 與提示詞模板**：
+  - 新增 `.agents/skills/video-production-qc/SKILL.md`（沉澱 5 階段守門流程、多模態看圖聽音驗證、逆向工程 5 問與 100 分制 `<90` 自動修訂規則）
+  - 新增 `docs/video_prompt_template.md`（20 行精簡發案模板：直接請 Agent 出片版／自己動手剪輯顧問版）
+- **專案交接**：統整更新 `progress.md`、`changelog.md`、`next_steps.md` 與 `HANDOVER.md`
+
 ## [2026-11-25]
 - Initial Commit (`b87beba`): 建立專案結構與核心規範文件
 - 環境建置：安裝全域技能 `ffmpeg-skill` v4.7.1（MIT License）至 `C:\Users\Administrator\.gemini\config\skills\ffmpeg-skill`，並驗證 Python 3.12.10 與 FFmpeg 8.1.1 環境
