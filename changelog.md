@@ -12,7 +12,7 @@
 - **通用剪輯品管 Skill 與提示詞模板**：
   - 新增 `.agents/skills/video-production-qc/SKILL.md`（沉澱 5 階段守門流程、多模態看圖聽音驗證、逆向工程 5 問與 100 分制 `<90` 自動修訂規則）
   - 新增 `docs/video_prompt_template.md`（20 行精簡發案模板：直接請 Agent 出片版／自己動手剪輯顧問版）
-- **專案交接**：統整更新 `progress.md`、`changelog.md`、`next_steps.md` 與 `HANDOVER.md`
+- **專案交接與雲端備份**：統整更新 `progress.md`、`changelog.md`、`next_steps.md` 與 `HANDOVER.md`；提交 Skill、模板與交接文件（`8bf8e9e`）並綁定推送至 `https://github.com/fuyoung205122/038-jianji-yingpian`（`master -> origin/master`）
 
 ## [2026-11-25]
 - Initial Commit (`b87beba`): 建立專案結構與核心規範文件

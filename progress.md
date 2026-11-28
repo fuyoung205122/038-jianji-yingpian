@@ -23,8 +23,9 @@
 - [x] **2027 管理本部尾牙邀請函 V3 日系暖白雜誌快閃四圖版（21.0s｜7.71 MB｜96/100 分）**：
   - 採高辨識度淺暖白和紙肌理 × 墨黑襯線 × 朱紅「宴」印章美學，前 3 秒美食快閃 3 連拍（含實拍動態握壽司與鐵板火焰）、第 2 幕編號特刊跨頁四連發（`01/04`～`04/04`，主動裁除底圖頂端黑天花板消除冷灰帶）、連續 21s 明亮輕快 *Life of Riley*（CC BY 4.0）＋14.05s 碰杯歡呼 Ducking、`-14.26 LUFS / -1.36 dBTP`，交付 `yearend_invite_v3.mp4` 與 8 格 `qa_preview_v3.jpg`
 - [x] **建立通用剪輯品管 Skill 與發案模板**：建立 `.agents/skills/video-production-qc/SKILL.md`（整合 5 階段守門、多模態看圖聽音自檢、逆向工程 5 問與 100 分制 `<90` 自動修訂機制）與精簡模板 `docs/video_prompt_template.md`
+- [x] **Git 版控與雲端備份**：提交 Skill、模板與交接文件（`8bf8e9e`），並綁定遠端 `https://github.com/fuyoung205122/038-jianji-yingpian` 完成 `master -> origin/master` 推送
 
 ## 待處理項目
 - [ ] 使用者最終試播比較 V1 / V2 / V3，挑選最終版發送至管理本部 LINE 群組（若要局部微調字句或順序可快速重產）
-- [ ] （選用）檢視 `git status` 並將今日新增之 `src/` 腳本、`.agents/skills/video-production-qc/` 與 `docs/` 提交至 Git（大型成片 `.mp4` 與 `qa_preview*.jpg` 可依需求決定是否加入 `.gitignore`）
+- [ ] （選用）視需要將今日新增之 `src/` 尾牙腳本提交並推送至 GitHub（大型成片 `.mp4` 與 `qa_preview*.jpg` 建議移至成品夾或加入 `.gitignore`）
 - [ ] （選用）確認無須重跑中繼檔後清理 `work/` 釋放磁碟空間，並視需要執行 `winget upgrade Gyan.FFmpeg` 升級至 8.1.2+

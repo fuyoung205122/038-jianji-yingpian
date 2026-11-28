@@ -9,8 +9,9 @@
    - **V2 暖赤金爵士微電影四圖版（95/100 分，推薦最溫馨有質感）**：[yearend_invite_v2.mp4](file:///e:/2026andigravity2/038-剪輯影片/yearend_invite_v2.mp4)（24.0s / 8.30 MB / *Backbay Lounge* / 預覽圖 [qa_preview_v2.jpg](file:///e:/2026andigravity2/038-剪輯影片/qa_preview_v2.jpg)）
    - **V1 經典黑金正式版（15.0s 精簡單圖版）**：[yearend_invite_15s.mp4](file:///e:/2026andigravity2/038-剪輯影片/yearend_invite_15s.mp4)（15.0s / 5.99 MB / 預覽圖 [qa_preview.jpg](file:///e:/2026andigravity2/038-剪輯影片/qa_preview.jpg)）
    - 若需修改日期、照片順序或字幕文案，直接調整對應 `src/yearend_v2_*.py` 或 `src/yearend_v3_*.py` 即可於 1 分鐘內重產並自動過品管。
-2. **確認 Git 版本提交與大檔規則**：
-   - 決定是否將今日新增腳本（`src/yearend*.py`、`src/build_yearend*.py`）、通用 Skill（`.agents/skills/video-production-qc/`）與發案模板（`docs/video_prompt_template.md`）commit 至 Git；根目錄產出之 `*.mp4`／`qa_preview*.jpg` 建議移至指定成品夾或加入 `.gitignore`。
+2. **（選用）補充提交 `src/` 腳本與大檔清理**：
+   - Skill（`.agents/skills/video-production-qc/`）、模板（`docs/video_prompt_template.md`）與交接文件已完成 Git 提交並推送至 `https://github.com/fuyoung205122/038-jianji-yingpian`（`master`）。
+   - 若要將今日新增的 `src/yearend*.py`、`src/build_yearend*.py` 也納入雲端版控，可直接 commit + push；根目錄產出之 `*.mp4`／`qa_preview*.jpg` 建議移至指定成品夾或加入 `.gitignore`。
 3. **開啟下一支影片製作（通用模板已就緒）**：
    - 9:16 短影音／活動宣傳／邀請函：直接套用 [docs/video_prompt_template.md](file:///e:/2026andigravity2/038-剪輯影片/docs/video_prompt_template.md) 搭配 `.agents/skills/video-production-qc/SKILL.md`。
    - 16:9 旅遊／生活長片（如 `D:\素材\2021`）：套用 `.agents/skills/travel-vlog-pipeline/SKILL.md`。

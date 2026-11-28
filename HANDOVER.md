@@ -21,11 +21,11 @@
 ## Current Progress
 - 尾牙邀請函 V1 / V2（四圖升級版）/ V3（四圖升級版）全數完成並通過多模態視聽檢驗：**100% 完成（✅ 已驗證）**。
 - 通用剪輯品管 Skill `video-production-qc` 與精簡發案模板：**100% 完成（✅ 已驗證）**。
-- Git 狀態：今日新增之腳本、Skill、模板與成品尚未 commit（待使用者決定是否忽略根目錄成片後提交）。
+- Git 與雲端同步狀態：已完成 Skill、模板與交接文件提交（`8bf8e9e`），並綁定推送至 GitHub 遠端 `https://github.com/fuyoung205122/038-jianji-yingpian`（`master -> origin/master`）；`src/` 腳本與根目錄 `.mp4`／`qa_preview*.jpg` 保留於本機工作區。
 
 ## Next Steps
 1. **最終版本定案發送**：試播並對照 `qa_preview_v2.jpg` 與 `qa_preview_v3.jpg`，挑選 V3（21s 暖白快閃吸睛）或 V2（24s 暖赤金爵士微電影）發送至管理本部 LINE 群組。
-2. **整理與 Git 提交**：將 `src/yearend*.py`、`src/build_yearend*.py`、`.agents/skills/video-production-qc/`、`docs/video_prompt_template.md` 與更新後交接文件提交至 Git，並決定是否將根目錄 `.mp4`／`qa_preview*.jpg` 移出或加入 `.gitignore`。
+2. **（選用）補充提交 `src/` 腳本與大檔整理**：視需要將今日新增之 `src/yearend*.py`、`src/build_yearend*.py` 提交並推送至 `origin/master`；根目錄 `.mp4`／`qa_preview*.jpg` 建議移至指定成品夾或加入 `.gitignore`。
 3. **後續新案製作**：依片型載入 `video-production-qc`（9:16 短影音／邀請函／宣傳片）或 `travel-vlog-pipeline`（16:9 旅遊生活長片）。
 4. **（選用）空間清理與 FFmpeg 升級**：確認不再重跑中繼檔後清理 `work/`；視需要升級 FFmpeg 至 8.1.2+。
 
